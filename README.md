@@ -383,17 +383,8 @@ Password: 123456
 
 Demo video link:
 
-```
-Add YouTube Unlisted Video Link Here
-```
+https://youtu.be/MNtH7NVNbOs?si=1pvEG1zTLLkLq4fy
 
-Example:
-
-```
-https://youtu.be/your-video-link
-```
-
----
 
 # 📚 Learning Outcomes
 
