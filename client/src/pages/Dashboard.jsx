@@ -61,10 +61,7 @@ export default function Dashboard() {
               <h2>Browse Doctors</h2>
               <p>View available doctors by specialty and department.</p>
             </Link>
-            <Link className="card card-action" to="/book">
-              <h2>Book Appointment</h2>
-              <p>Schedule your next visit with a doctor.</p>
-            </Link>
+           
             <Link className="card card-action" to="/appointments">
               <h2>My Appointments</h2>
               <p>See your booked appointments and statuses.</p>
